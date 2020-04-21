@@ -10,6 +10,6 @@ Example of West Lafayette weather in 5 days with every 3 hours being recorded:
 
 **`api.openweathermap.org/data/2.5/forecast?q={city name}&appid={your api key}`**
 
-q city name, state and and country code divided by comma, use ISO 3166 country codes. You can specify the parameter not only in English. In this case, the API response should be returned in the same language as the language of requested location name if the location is in our predefined list of more than 200,000 locations.
+'**q**' city name, state and and country code divided by comma, use ISO 3166 country codes. You can specify the parameter not only in English. In this case, the API response should be returned in the same language as the language of requested location name if the location is in our predefined list of more than 200,000 locations.
 
 
