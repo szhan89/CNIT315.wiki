@@ -4,7 +4,7 @@ The API used in this project will return a file in XML or JSON format.
 You can search weather forecast for 5 days with data every 3 hours by city name/city ID/Geographic Coordinates/ZIP Code.
 
 Example of West Lafayette weather in 5 days with every 3 hours being recorded:
-> http://api.openweathermap.org/data/2.5/forecast?zip=47906,us&appid=2d2179e0ac9680ea504b01d61da6ba23&mode=xml
+> http://api.openweathermap.org/data/2.5/forecast?zip=47906,us&appid=2d2179e0ac9680ea504b01d61da6ba23&mode=json
 
 **API Call By City**
 
